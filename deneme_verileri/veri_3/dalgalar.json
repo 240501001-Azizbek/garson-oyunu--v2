@@ -1,0 +1,43 @@
+[
+  {
+    "tick": 13,
+    "tip": "ufo",
+    "adet": 6,
+    "aralik": 3
+  },
+  {
+    "tick": 20,
+    "tip": "dev",
+    "adet": 3,
+    "aralik": 2
+  },
+  {
+    "tick": 49,
+    "tip": "yesil",
+    "adet": 7,
+    "aralik": 3
+  },
+  {
+    "tick": 94,
+    "tip": "robot",
+    "adet": 2,
+    "aralik": 9
+  },
+  {
+    "tick": 130,
+    "tip": "yesil",
+    "adet": 8,
+    "aralik": 4
+  },
+  {
+    "tick": 90,
+    "tip": "yesil",
+    "aralik": 2
+  },
+  {
+    "tick": 167,
+    "tip": "ufo",
+    "adet": 5,
+    "aralik": 2
+  }
+]

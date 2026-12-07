@@ -1,0 +1,10 @@
+15 KUR 1 roket
+0 KUR 2 simit
+0 KUR 4 caydanlik
+20 KUR 2
+24 KUR 3 lokum
+64 KUR 5 simit
+abc KUR 1 simit
+0 KUR 1 simit
+144 KUR 1 caydanlik
+30 KUR 1 simit 2

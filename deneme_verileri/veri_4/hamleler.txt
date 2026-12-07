@@ -1,0 +1,10 @@
+0 KUR 2 simit
+0 KUR 1 caydanlik
+40 KUR 5 lokum
+12 YIK 1 simit
+55 KUR 3 simit
+0 KUR 1 simit
+20 KUR 2
+15 KUR 99 simit
+75 KUR 4 caydanlik
+111 KUR 6 simit

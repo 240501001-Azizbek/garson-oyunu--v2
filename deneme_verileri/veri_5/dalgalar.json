@@ -1,0 +1,31 @@
+[
+  {
+    "tick": 4,
+    "tip": "ufo",
+    "adet": 5,
+    "aralik": 3
+  },
+  {
+    "tick": 20,
+    "tip": "dev",
+    "adet": 3,
+    "aralik": 2
+  },
+  {
+    "tick": 36,
+    "tip": "robot",
+    "adet": 3,
+    "aralik": 10
+  },
+  {
+    "tick": 90,
+    "tip": "yesil",
+    "aralik": 2
+  },
+  {
+    "tick": 70,
+    "tip": "yesil",
+    "adet": 8,
+    "aralik": 3
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "dusmanlar": {
+    "yesil": {
+      "can": 25,
+      "hiz": 1.0,
+      "zirh": 0,
+      "odul": 4
+    },
+    "ufo": {
+      "can": 8,
+      "hiz": 2.0,
+      "zirh": 0,
+      "odul": 5
+    },
+    "robot": {
+      "can": 49,
+      "hiz": 0.5,
+      "zirh": 2,
+      "odul": 10
+    }
+  },
+  "kuleler": {
+    "simit": {
+      "maliyet": 28,
+      "menzil": 3.5,
+      "hasar": 8,
+      "bekleme": 1
+    },
+    "caydanlik": {
+      "maliyet": 48,
+      "menzil": 2.0,
+      "hasar": 9,
+      "bekleme": 3,
+      "alan": 2.0
+    },
+    "lokum": {
+      "maliyet": 43,
+      "menzil": 2.0,
+      "hasar": 3,
+      "bekleme": 2,
+      "yavaslatma": 5
+    }
+  }
+}
