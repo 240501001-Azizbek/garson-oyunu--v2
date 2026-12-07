@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Oyunu UPBGE ile Başlat",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}\\.vscode\\run-game.ps1\"",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
