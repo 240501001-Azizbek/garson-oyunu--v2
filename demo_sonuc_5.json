@@ -1,0 +1,1 @@
+{"durum": "KAZANDI", "tick": 131, "para": 14, "cay": 1, "oldurulen": {"yesil": 2, "ufo": 5, "robot": 0}, "kurulan_kuleler": {"2": "simit", "4": "caydanlik", "1": "lokum"}, "basarisiz_hamleler": 0, "hatali_hamleler": [[1, "fazla parametre"], [3, "bilinmeyen komut"], [5, "gecersiz sayi"], [7, "sira hatasi"]], "hatali_dalgalar": [[2, "bilinmeyen tip"], [4, "eksik alan"]]}
