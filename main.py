@@ -192,7 +192,7 @@ def _zaman_sinirli(kur, test):
         try:
             kutu["farklar"] = _testi_calistir(kur, test)
         except BaseException as e:  # sys.exit() / SystemExit de bir test hatasıdır
-            kutu["farklar"] = [f"program hata verdi: {type(e).__name__}: {e}"]
+            kutu["farklar"] = [f"program HATA verdi: {type(e).__name__}: {e}"]
 
     t = threading.Thread(target=is_parcacigi, daemon=True)
     t.start()
