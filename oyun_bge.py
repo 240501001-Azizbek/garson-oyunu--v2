@@ -944,6 +944,42 @@ def _dusman_etiketi(tip):
         "boss": "PATRON UZAYLI",
     }.get(tip, tip.upper())
 
+def _rekor_kaydet():
+    yol = os.path.join(PROJE_KLASORU, "rekor_tablosu.json")
+
+    oldurulen = DURUM.get("oldurulen", {})
+    toplam_oldurme = sum(oldurulen.values())
+
+    altin = int(DURUM.get("para", 0))
+    sonuc = DURUM.get("sonuc")
+
+    bonus = 500 if sonuc == "KAZANDI" else 0
+    skor = altin + toplam_oldurme * 10 + bonus
+
+    try:
+        with open(yol, "r", encoding="utf-8") as dosya:
+            veri = json.load(dosya)
+    except (FileNotFoundError, json.JSONDecodeError):
+        veri = {"rekorlar": []}
+
+    veri.setdefault("rekorlar", [])
+
+    veri["rekorlar"].append({
+        "oyuncu": "Oyuncu",
+        "skor": skor,
+        "altin": altin,
+        "oldurulen": toplam_oldurme,
+        "sonuc": sonuc
+    })
+
+    veri["rekorlar"] = sorted(
+        veri["rekorlar"],
+        key=lambda x: x["skor"],
+        reverse=True
+    )[:5]
+
+    with open(yol, "w", encoding="utf-8") as dosya:
+        json.dump(veri, dosya, ensure_ascii=False, indent=4)
 
 def baslat():
     global DURUM, HAMLELER, SON_TICK_ZAMANI, KOORDINAT_CARPANI
